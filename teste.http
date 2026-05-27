@@ -1,0 +1,24 @@
+POST http://localhost/Nilma/cliente.php 
+Content-Type: application/json
+
+{ 
+    "nome": "Mayron",
+    "sobrenome": "Silva",
+    "email": "msilva@example.com",
+    "telefone": "(11) 12345-5678"
+
+
+}
+
+###
+GET http://localhost/Nilma/cliente.php
+
+
+###
+GET http://localhost/Nilma/cliente.php?id=2
+
+### 
+DELETE http://localhost/Nilma/cliente.php?id=2
+
+### 
+GET http://localhost/Nilma/cliente.php?id=1
